@@ -1,0 +1,58 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- RedUVG Foreground Icon -->
+    <!-- Safe zone: 21 to 87 -->
+
+    <!-- Stylized 'R' as a network of nodes -->
+    <!-- Using primary green: #20b315 -->
+
+    <!-- Main spine with nodes -->
+    <path
+        android:fillColor="#20b315"
+        android:pathData="M38,32 L38,76"
+        android:strokeWidth="5"
+        android:strokeColor="#20b315"
+        android:strokeLineCap="round"/>
+
+    <!-- Curved top part -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M38,32 C58,32 68,36 68,47 C68,58 58,62 38,62"
+        android:strokeWidth="5"
+        android:strokeColor="#20b315"
+        android:strokeLineCap="round"/>
+
+    <!-- Connecting leg -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M48,62 L68,76"
+        android:strokeWidth="5"
+        android:strokeColor="#20b315"
+        android:strokeLineCap="round"/>
+
+    <!-- Network Nodes (Circles) -->
+    <!-- Top left -->
+    <path
+        android:fillColor="#20b315"
+        android:pathData="M38,32m-4,0a4,4 0 1,1 8,0a4,4 0 1,1 -8,0" />
+    <!-- Bottom left -->
+    <path
+        android:fillColor="#20b315"
+        android:pathData="M38,76m-4,0a4,4 0 1,1 8,0a4,4 0 1,1 -8,0" />
+    <!-- Middle right -->
+    <path
+        android:fillColor="#20b315"
+        android:pathData="M68,47m-4,0a4,4 0 1,1 8,0a4,4 0 1,1 -8,0" />
+    <!-- Bottom right -->
+    <path
+        android:fillColor="#20b315"
+        android:pathData="M68,76m-4,0a4,4 0 1,1 8,0a4,4 0 1,1 -8,0" />
+    <!-- Center junction -->
+    <path
+        android:fillColor="#20b315"
+        android:pathData="M48,62m-3,0a3,3 0 1,1 6,0a3,3 0 1,1 -6,0" />
+
+</vector>

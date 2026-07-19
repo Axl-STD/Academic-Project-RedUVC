@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">RedUVG</string>
+    <string name="red">RED</string>
+    <string name="uvg">UVG</string>
+    <string name="sur">SUR</string>
+    <string name="inicio">Inicio...</string>
+    <string name="usuario">Usuario</string>
+    <string name="contrasena">Contraseña</string>
+    <string name="ingresar">Ingresar</string>
+
+    <string name="nav_inicio">Inicio</string>
+    <string name="nav_destacados">Destacados</string>
+    <string name="nav_buscar">Buscar</string>
+    <string name="nav_perfil">Perfil</string>
+
+    <string name="uvg_sur">UVG SUR</string>
+    <string name="proyectos_destacados">Proyectos Destacados</string>
+    <string name="buscar_proyectos">Buscar proyectos</string>
+
+    <string name="filtro_anio">Año</string>
+    <string name="filtro_carrera">Carrera</string>
+    <string name="filtro_semestre">Semestre</string>
+
+    <string name="agregar_comentario">Agregar Comentario</string>
+    <string name="escribe_algo">Escribe algo...</string>
+    <string name="publicar">Publicar</string>
+
+    <string name="error_vacio">El comentario no puede estar vacío</string>
+    <string name="error_limite_comentarios">Máximo 3 comentarios permitidos por proyecto</string>
+    <string name="error_profanidad">El comentario contiene lenguaje inapropiado</string>
+    <string name="like_actualizado">Like actualizado</string>
+    <string name="error_like">Error al dar like</string>
+    <string name="error_carga">Error al cargar datos</string>
+
+    <string name="ver_comentarios">Ver los %1$d comentarios…</string>
+    <string name="autor_id">Autor ID: %1$d</string>
+    <string name="likes_count">%1$d likes</string>
+    <string name="info_academica">Información Académica</string>
+    <string name="cerrar_sesion">Cerrar Sesión</string>
+    <string name="mis_proyectos">Mis Proyectos</string>
+    <string name="carrera_id">Carrera ID: %1$d</string>
+    <string name="perfil_detalles">Año: %1$d | Situación: %2$s</string>
+    <string name="error_perfil">Error al cargar el perfil</string>
+    <string name="nav_solicitudes">Solicitudes</string>
+</resources>
