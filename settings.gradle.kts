@@ -22,6 +22,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "RedUVG"
+rootProject.name = "RedUVC"
 include(":app")
  

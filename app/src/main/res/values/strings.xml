@@ -1,7 +1,7 @@
 <resources>
-    <string name="app_name">RedUVG</string>
+    <string name="app_name">RedUVC</string>
     <string name="red">RED</string>
-    <string name="uvg">UVG</string>
+    <string name="uvg">UVC</string>
     <string name="sur">SUR</string>
     <string name="inicio">Inicio...</string>
     <string name="usuario">Usuario</string>
@@ -13,7 +13,7 @@
     <string name="nav_buscar">Buscar</string>
     <string name="nav_perfil">Perfil</string>
 
-    <string name="uvg_sur">UVG SUR</string>
+    <string name="uvg_sur">UVC SUR</string>
     <string name="proyectos_destacados">Proyectos Destacados</string>
     <string name="buscar_proyectos">Buscar proyectos</string>
 

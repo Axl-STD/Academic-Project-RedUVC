@@ -50,7 +50,7 @@
                     android:textColor="@color/black"
                     android:textSize="18sp"
                     android:textStyle="bold"
-                    tools:text="Proyecto UVG" />
+                    tools:text="Proyecto UVC" />
 
                 <TextView
                     android:id="@+id/tvAuthorName"

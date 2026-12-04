@@ -18,7 +18,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="64dp"
-        android:text="RED UVG"
+        android:text="RED UVC"
         android:textColor="@color/primary"
         android:textSize="44sp"
         android:textStyle="bold"
